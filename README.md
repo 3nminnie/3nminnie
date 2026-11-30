@@ -12,7 +12,7 @@ Java · Python · SQL (MySQL, Oracle) · Git
 - **GiveConnect Malaysia**: bilingual NGO donation platform prototyped with AI tools from a PRD I wrote
 
 ### 🎯 Currently
-- Looking for a **Software / IT internship** · available **Feb – May 2027**
+- Looking for a **Software / IT internship** · available **15Feb – 15May 2027**
 - Learning: OOP design, databases, data structures
 
 ### 🏆 Activities
