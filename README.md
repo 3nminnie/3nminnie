@@ -8,7 +8,7 @@ Java · Python · SQL (MySQL, Oracle) · Git
 
 ### 📌 Projects
 - **Pharmacy Stock & Prescription System**: Java desktop app with MySQL + JDBC (I built the database and CRUD layer)
-- **Inventory & Sales System**: Python group project (I built the Product Management module)
+- **Small Business Inventory & Sales System**: Python + JSON group project. I led the team and built `main.py` (main menu), `inventory.py` (inventory management) and `utils.py` (shared utilities)
 - **GiveConnect Malaysia**: bilingual NGO donation platform prototyped with AI tools from a PRD I wrote
 
 ### 🎯 Currently
