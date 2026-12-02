@@ -1,6 +1,6 @@
 # Hi, I'm Hui En 👋
 
-Computer Science student at **UCSI University** (2025 – 2028), based in Kuala Lumpur.
+Computer Science student at **UCSI University** (2026 – 2029), based in Kuala Lumpur.
 Before studying CS, I worked 10 months as a clinic assistant, using the clinic management system daily, from patient registration to dispensing and panel claims.
 
 ### 🔧 Tech
