@@ -19,4 +19,4 @@ Java · Python · SQL (MySQL, Oracle) · Streamlit · Supabase · Git
 ### 🏆 Activities
 ILMUcode: Jom Bina Hackathon · CTF · Top Coders Malaysia 2026 · Prompt Engineering Workshop
 
-📫 chewhuien06@gmail.com · [LinkedIn](https://www.linkedin.com/in/chewhuien)
+📫 chewhuien06@gmail.com
