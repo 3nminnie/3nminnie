@@ -9,7 +9,7 @@ Java · Python · SQL (MySQL, Oracle) · Streamlit · Supabase · Git
 ### 📌 Projects
 - **[Chat2Order](https://github.com/linnyaoo/Chat2Order)**: AI WhatsApp order assistant for a real home catering business, built at the ILMUcode: Jom Bina hackathon (Python, Streamlit, Supabase, ILMU AI). I built the login page, order list, receipts, pricing rules and deployment · [live app](https://chat2order-dmricbtbwazytwwmpscszj.streamlit.app/)
 - **[Pharmacy Stock & Prescription System](https://github.com/3nminnie/pharmacy-system)**: Java Swing desktop app with MySQL + JDBC. I built the database, the CRUD layer, the model classes and the medicine screen
-- **[Small Business Inventory & Sales System](https://github.com/3nminnie/small-business-inventory-system)**: Python + JSON group project. I led the team and built `main.py` (main menu), `inventory.py` (inventory management) and `utils.py` (shared utilities)
+- **[Small Business Inventory & Sales System](https://github.com/3nminnie/small-business-inventory-system)**: Python + JSON group project. I built `main.py` (main menu), `inventory.py` (inventory management) and `utils.py` (shared utilities)
 - **[GiveConnect Malaysia](https://github.com/3nminnie/giveconnect-malaysia-html)**: bilingual NGO donation platform prototyped with AI tools from a PRD I wrote
 
 ### 🎯 Currently
